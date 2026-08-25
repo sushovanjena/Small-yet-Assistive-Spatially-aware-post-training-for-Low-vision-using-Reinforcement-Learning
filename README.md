@@ -1,11 +1,14 @@
-# P16 BLV -- Blind-and-Low-Vision Video Description
+# Blind-and-Low-Vision Video Description
 
-Course: CS671 Deep Learning  |  Team: P16  |  Model: SmolVLM2-500M
+Model: SmolVLM2-500M
 
 Fine-tuning a lightweight vision-language model to generate accessibility-focused
 video descriptions for blind and low-vision users. Pipeline covers teacher-student
-distillation , SFT, GRPO, and SFT-patch, with a final GGUF export for deployment.
+distillation , SFT, GRPO, and SFT-patch, with a final GGUF export for deployment. The distillation is done from a larger model Gemma-4-31B-IT and the student is trained using Reinforcement Learning.
+The goal is to enhance the spatial awareness and directional cues for SmolVLM-500 M.
 
+Interestingly, as an emergent capability the OCR performance also increased highly.
+More elaborate documentation is present in the /docs folder.
 ---
 
 ## Final Evaluation Results
